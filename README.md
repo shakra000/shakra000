@@ -16,6 +16,7 @@ I studied Computer Science at the University of the People and I am finishing an
 | [Shakra Search](https://github.com/shakra000/search-engine) | A search hub that routes you to my live projects | [Open](https://shakra000.github.io/search-engine/) |
 | [Cosmic Explorer](https://github.com/shakra000/universe) | Planet facts, weight and age calculator, cosmic numbers | [Open](https://shakra000.github.io/universe/) |
 | [Shakra Cafe](https://github.com/shakra000/cafe-2025) | Animated café landing page | [Open](https://shakra000.github.io/cafe-2025/) |
+| [Dar al-Saj](https://github.com/shakra000/Restaurant) | Restaurant landing page concept | [Open](https://shakra000.github.io/Restaurant/) |
 | [Space Blaster](https://github.com/shakra000/SpaceBlaster) | Retro browser space shooter | [Open](https://shakra000.github.io/SpaceBlaster/) |
 
 ### Tools
