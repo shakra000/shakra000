@@ -18,6 +18,10 @@ I studied Computer Science at the University of the People and I am finishing an
 | [Shakra Cafe](https://github.com/shakra000/cafe-2025) | Animated café landing page | [Open](https://shakra000.github.io/cafe-2025/) |
 | [Space Blaster](https://github.com/shakra000/SpaceBlaster) | Retro browser space shooter | [Open](https://shakra000.github.io/SpaceBlaster/) |
 
+### Tools
+
+- **[portmap](https://github.com/shakra000/shakra-linux-portmap)**: shows which process is on which port, and the folder it was started from. One line to install, no root needed.
+
 ### Stack
 
 HTML · CSS · JavaScript · Python · Linux · Git
