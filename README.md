@@ -1,16 +1,27 @@
-## Hi there 👋
+# Shakra
 
-<!--
-**shakra000/shakra000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Free programming and cybersecurity education, and the tools that come out of it.
 
-Here are some ideas to get you started:
+بناء أدوات وشرح البرمجة والأمن السيبراني بالعربي والإنجليزي
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I studied Computer Science at the University of the People and I am finishing an MSc in Financial Engineering at WorldQuant University. I run **Shakra**, a free education initiative for beginners: lessons on my blog, YouTube and WhatsApp, plus the projects below.
+
+**What I build:** security tools in the browser, small Python utilities, Linux helpers, and front-end pages that actually look designed.
+
+### Live projects
+
+| Project | What it does | Demo |
+|---|---|---|
+| [Password Generator & Analyzer](https://github.com/shakra000/PasswordGeneratorAndAnalyzer) | Password strength scoring, simulated crack times, password generator | [Open](https://shakra000.github.io/PasswordGeneratorAndAnalyzer/) |
+| [Shakra Search](https://github.com/shakra000/search-engine) | A search hub that routes you to my live projects | [Open](https://shakra000.github.io/search-engine/) |
+| [Cosmic Explorer](https://github.com/shakra000/universe) | Planet facts, weight and age calculator, cosmic numbers | [Open](https://shakra000.github.io/universe/) |
+| [Shakra Cafe](https://github.com/shakra000/cafe-2025) | Animated café landing page | [Open](https://shakra000.github.io/cafe-2025/) |
+| [Space Blaster](https://github.com/shakra000/SpaceBlaster) | Retro browser space shooter | [Open](https://shakra000.github.io/SpaceBlaster/) |
+
+### Stack
+
+HTML · CSS · JavaScript · Python · Linux · Git
+
+### Find me
+
+[Blog](https://shakrama.blogspot.com) · [YouTube](https://youtube.com/@Shakra_2200) · [Instagram](https://instagram.com/shakra_222000) · [Credly](https://credly.com/users/majeda-shakra)
