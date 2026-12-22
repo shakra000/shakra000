@@ -8,6 +8,25 @@ I studied Computer Science at the University of the People and I am finishing an
 
 **What I build:** security tools in the browser, small Python utilities, Linux helpers, and front-end pages that actually look designed.
 
+### Tools
+
+Small, free, no account. Each one has a live page you can open and try.
+
+| Tool | What it does | Live |
+|---|---|---|
+| [todos](https://github.com/shakra000/shakra-python-todos) | Find every TODO, FIXME, HACK and XXX in a folder, with file and line number | [Open](https://shakra000.github.io/shakra-python-todos/) |
+| [contrast](https://github.com/shakra000/shakra-web-contrast) | WCAG colour contrast checker: the ratio, AA and AAA verdicts, and the closest colour that passes | [Open](https://shakra000.github.io/shakra-web-contrast/) |
+| [tidy](https://github.com/shakra000/shakra-python-tidy) | Sort a messy Downloads folder into images, documents, video, audio, archives and code, with an undo file | [Open](https://shakra000.github.io/shakra-python-tidy/) |
+| [bigfiles](https://github.com/shakra000/shakra-linux-bigfiles) | The biggest files and folders on a Linux disk, biggest first | [Open](https://shakra000.github.io/shakra-linux-bigfiles/) |
+| [invoice](https://github.com/shakra000/shakra-web-invoice) | Make a clean invoice in the browser: line items, discount, tax, print or save as PDF | [Open](https://shakra000.github.io/shakra-web-invoice/) |
+| [logins](https://github.com/shakra000/shakra-linux-logins) | Read a Linux auth log: who tried to log in, from where, with which usernames | [Open](https://shakra000.github.io/shakra-linux-logins/) |
+| [csvclean](https://github.com/shakra000/shakra-python-csvclean) | Clean a messy CSV: spaces, header names, empty and duplicate rows | [Open](https://shakra000.github.io/shakra-python-csvclean/) |
+| [diff](https://github.com/shakra000/shakra-web-diff) | Compare two texts and see what changed, line by line and word by word | [Open](https://shakra000.github.io/shakra-web-diff/) |
+| [perms](https://github.com/shakra000/shakra-linux-perms) | Explain Linux file permissions in plain words and flag the dangerous ones | [Open](https://shakra000.github.io/shakra-linux-perms/) |
+| [dupes](https://github.com/shakra000/shakra-python-dupes) | Find duplicate files and see how much space you would get back | [Open](https://shakra000.github.io/shakra-python-dupes/) |
+| [cron](https://github.com/shakra000/shakra-web-cron) | Read a cron expression in plain English and see the next five run times | [Open](https://shakra000.github.io/shakra-web-cron/) |
+| [portmap](https://github.com/shakra000/shakra-linux-portmap) | Which process is holding a port, and which folder it was started from | command line |
+
 ### Live projects
 
 | Project | What it does | Demo |
@@ -18,10 +37,7 @@ I studied Computer Science at the University of the People and I am finishing an
 | [Shakra Cafe](https://github.com/shakra000/cafe-2025) | Animated café landing page | [Open](https://shakra000.github.io/cafe-2025/) |
 | [Dar al-Saj](https://github.com/shakra000/Restaurant) | Restaurant landing page concept | [Open](https://shakra000.github.io/Restaurant/) |
 | [Space Blaster](https://github.com/shakra000/SpaceBlaster) | Retro browser space shooter | [Open](https://shakra000.github.io/SpaceBlaster/) |
-
-### Tools
-
-- **[portmap](https://github.com/shakra000/shakra-linux-portmap)**: shows which process is on which port, and the folder it was started from. One line to install, no root needed.
+| [Resume](https://github.com/shakra000/Resume) | My resume page | [Open](https://shakra000.github.io/Resume/) |
 
 ### Stack
 
