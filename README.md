@@ -14,6 +14,7 @@ Small, free, no account. Each one has a live page you can open and try.
 
 | Tool | What it does | Live |
 |---|---|---|
+| [errors](https://github.com/shakra000/shakra-linux-errors) | Group journalctl errors by unit: which service is complaining, how often, and the newest message | [Open](https://shakra000.github.io/shakra-linux-errors/) |
 | [todos](https://github.com/shakra000/shakra-python-todos) | Find every TODO, FIXME, HACK and XXX in a folder, with file and line number | [Open](https://shakra000.github.io/shakra-python-todos/) |
 | [contrast](https://github.com/shakra000/shakra-web-contrast) | WCAG colour contrast checker: the ratio, AA and AAA verdicts, and the closest colour that passes | [Open](https://shakra000.github.io/shakra-web-contrast/) |
 | [tidy](https://github.com/shakra000/shakra-python-tidy) | Sort a messy Downloads folder into images, documents, video, audio, archives and code, with an undo file | [Open](https://shakra000.github.io/shakra-python-tidy/) |
