@@ -14,6 +14,7 @@ Small, free, no account. Each one has a live page you can open and try.
 
 | Tool | What it does | Live |
 |---|---|---|
+| [gpufit](https://github.com/shakra000/shakra-linux-gpufit) | Which local AI models fit on your GPU: paste nvidia-smi output, see what fits at fp16, int8 and int4 | [Open](https://shakra000.github.io/shakra-linux-gpufit/) |
 | [secret-scanner](https://github.com/shakra000/shakra-web-secret-scanner) | Check text for API keys, passwords, card numbers, emails and internal addresses before you paste it into an AI chat, and copy a redacted version | [Open](https://shakra000.github.io/shakra-web-secret-scanner/) |
 | [errors](https://github.com/shakra000/shakra-linux-errors) | Group journalctl errors by unit: which service is complaining, how often, and the newest message | [Open](https://shakra000.github.io/shakra-linux-errors/) |
 | [todos](https://github.com/shakra000/shakra-python-todos) | Find every TODO, FIXME, HACK and XXX in a folder, with file and line number | [Open](https://shakra000.github.io/shakra-python-todos/) |
@@ -48,4 +49,5 @@ HTML · CSS · JavaScript · Python · Linux · Git
 ### Find me
 
 [Blog](https://shakrama.blogspot.com) · [YouTube](https://youtube.com/@Shakra_2200) · [Instagram](https://instagram.com/shakra_222000) · [Credly](https://credly.com/users/majeda-shakra)
+
 
